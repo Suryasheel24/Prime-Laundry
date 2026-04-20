@@ -1,0 +1,43 @@
+============================================================
+PRIME DRY CLEAN & LAUNDRY SERVICES - PROJECT SUMMARY
+============================================================
+
+1. BASIC SUMMARY
+Prime Dry Clean is a premium, eco-friendly laundry and dry-cleaning service website based in Noida Extension. 
+The site is built with a modern "World-Class" aesthetic featuring glassmorphism, smooth Framer Motion 
+animations, and a professional mint-green/dark-navy theme. It includes a lead-generation system via an 
+interactive 30% OFF discount modal to convert visitors into customers.
+
+2. PAGE STRUCTURE
+There are 4 main interactive pages in the application:
+• Home Page: Main landing with hero section, service highlights, and "Why Choose Us" sections.
+• About Us: Details the company history, mission, and professional staff.
+• Our Services: A comprehensive breakdown of all fabric care offerings.
+• Contact Us: Direct contact information, operating hours, and location details.
+
+3. RESPONSIVE DETAILS
+The site is fully responsive and optimized for the following device categories:
+• Desktop Tight (1280px): Optimized layout to prevent "squeezing" of hero images and navigation.
+• Tablets (1024px): 100% width fluid containers, 2-column grid layouts, and vertical stacking for hero sections.
+• Small Tablets/Mobile Landscape (768px): Hamburger menu activation, full-screen navigation overlay, and simplified typography.
+• Small Mobile (480px): 1-column stacking for all service/contact cards, with 92% fluid width for modals to ensure fit.
+
+4. CORE MODULES & TOOLS
+• Framer Motion: Used for high-performance UI animations, staggered reveal sequences, and the smooth modal entrance/exit.
+• Lottie Player: Powers the interactive "30% OFF" vector animation in the hero section.
+• React Hooks: State management (useState) for the modal toggle and scroll-locking logic (useEffect).
+• Glassmorphism: Custom CSS backdrop-filters for a premium, modern feel.
+
+5. COLOR PALETTE
+• Primary (Eco Mint): #00d9a3 - Used for buttons, highlights, and branding.
+• Primary Dark (Emerald): #00b386 - Used for hover states and gradients.
+• Secondary (Deep Navy): #0b0e1a - Used for headings, overlays, and professional backgrounds.
+• Text Light: #e2e8f0 - High contrast text for dark backgrounds.
+• Text Dark: #1e293b - Main content color for light backgrounds.
+
+6. RUNNING THE PROJECT
+To start the development server, run the following command in your terminal:
+
+npm run dev
+
+============================================================
